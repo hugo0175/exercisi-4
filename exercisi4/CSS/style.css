@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+  border-collapse: collapse;
+}
+body{
+    background-color: rgb(131, 131, 131);
+}
+header{
+    background-color: rgb(145, 145, 145);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    border: 20px;
+    background-color: rgb(255, 255, 255);
+    border-color: white;
+    border-radius: 20px;
+    padding: 25px;
+    gap: 20px;
+    
+}
+.comic{
+    background-color: rgb(149, 149, 149);
+}
+img{
+    border-radius: 20px;
+    border: solid; color: violet;
+    width: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+h3,h4{
+    color: rgb(41, 6, 72);
+    margin-top: 20px;
+    text-align: center;
+}
